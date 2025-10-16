@@ -1,0 +1,24 @@
+.header-page{
+    z-index: 100;
+    color: var(--white);
+    padding-top: 24px;
+    padding-bottom: 24px;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--secondary);
+}
+.header-page-row{justify-content: space-between;}
+.header-page-row{gap: 100px;}
+.header-page-item{gap: var(--gap--lg);}
+.header-page-row, .header-page-item{
+    display: flex;
+    align-items: center;
+}
+
+.call-header-block{
+    align-items: center;
+    display: flex; gap: var(--gap--lg);
+}
+.header-page .record-list{
+    flex: auto; justify-content: space-around;
+}

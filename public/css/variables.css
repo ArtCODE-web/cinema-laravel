@@ -1,0 +1,65 @@
+
+
+:root {
+    --defaultTextColor: #000000;
+    --bg-wrapper: #447787;
+    --primary: #E92B43;
+    --primary-2: #FF0000;
+    --secondary: #123D4B;
+    --secondary-2: #0C3542;
+    --other-color-1: #A0AEB7;
+    --other-color-2: #F2F2F5;
+    --other-color-3: #727276;
+    --color-text: #4C4C4F;
+    --border-color: #E7E7EC;
+    --border-color-2: rgba(160, 174, 183, 0.3);
+    --white: #fff;
+    --black: #000;
+    
+    /* tipografy */
+    --fotnFamily: 'Roboto', sans-serif;
+    --defaultFontSize: var(--text-lg);
+    --defaultLineHeight: 18px;
+    --defaultFontWeight: 400;
+    --h1Size: 64px;
+    --h2Size: 44px;
+    --h3Size: 24px;
+    --h4Size: 20px;
+    --h5Size: 16px;
+
+    --text-xs: 11px;
+    --text-sm: 12px;
+    --text-md: 13px;
+    --text-lg: 14px;
+    --text-xl: 15px;
+    --text-2xl: 16px;
+    
+    /* gap */
+    --gap-xs: 8px;
+    --gap--sm: 10px;
+    --gap--md: 12px;
+    --gap--lg: 15px;
+
+    /* radius */
+    --defaultRaduis: 16px;
+    --other-radius-1: 3px;
+    --other-radius-2: 5px;
+    /* sizes */
+    --size-xs: 32px;
+    --size-sm: 36px;
+    --size-md: 40px;
+    --size-lg: 44px;
+    --size-xl: 46px;
+
+    /* icons */
+    --ico-size: 10px;
+    
+    /* buttons */
+    --btn-size-xs: var(--size-xs);
+    --btn-size-sm: var(--size-sm);
+
+    /* others */
+    --px-container: 15px;
+    --size-container: 1240px;
+    --tabs-header-size: 48px;
+}

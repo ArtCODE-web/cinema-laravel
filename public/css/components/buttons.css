@@ -1,0 +1,107 @@
+.btn {
+    border: 1px solid transparent;
+    font-size: var(--defaultFontSize);
+    line-height: var(--defaultLineHeight);
+    background-color: transparent;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    -webkit-transition: all .3s ease;
+    -o-transition: all .3s ease;
+    transition: all .3s ease;
+    text-align: center;
+    --min-height: unset;
+    min-height: var(--min-height);
+    gap: var(--gap-xs);
+    border-radius: 360px;
+    cursor: pointer;
+}
+
+.btn-link{
+    font-weight: 400;
+    text-align: unset;
+    width: max-content;
+    max-width: 100%;
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: var(--white);
+}
+.btn-primary:hover {
+    border-color: transparent;
+    background-color: var(--white);
+    color: var(--primary);
+}
+
+.btn-primary-2 {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: var(--white);
+}
+.btn-primary-2:hover {
+    border-color: var(--primary);
+    background-color: var(--white);
+    color: var(--primary);
+}
+
+.pick-control-btn{
+    font-weight: 400;
+     background-color: var(--white);
+     color: var(--defaultTextColor);
+     border-color: var(--border-color);
+}
+.pick-control-btn:hover{
+    border-color: var(--primary);
+    background-color: var(--white);
+    color: var(--primary);
+}
+.pick-control input:checked ~ .pick-control-btn{
+    background-color: var(--primary); color: var(--white);
+    border-color: var(--primary); pointer-events: none;
+}
+
+.btn-other {
+    color: var(--other-color-1);
+}
+.btn-other:hover{
+    color: var(--white);
+}
+
+
+.btn-other-2 {
+    color: var(--secondary);
+}
+
+
+
+.btn.disabled {
+    pointer-events: none;
+    opacity: .65;
+}
+
+.btn-xs {
+    padding: 4px 15px;
+    --min-height: var(--btn-size-xs);
+    --ico-size: var(--min-height);
+    --defaultFontSize: var(--text-lg);
+}
+
+.btn-sm {
+    padding: 4px 15px;
+    --min-height: var(--btn-size-sm);
+    --ico-size: var(--min-height);
+    --defaultFontSize: var(--text-lg);
+}
+
+
+.btn-square {
+    width: var(--min-height);
+    min-width: var(--min-height);
+    height: var(--min-height);
+    padding: 0;
+    flex: 0 0 var(--min-height);
+}
+

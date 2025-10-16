@@ -1,0 +1,112 @@
+.footer-page{
+    background-color: var(--secondary-2);
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-columns, .footer-page-item{
+    display: flex;
+    flex-direction: column;
+}
+.footer-columns .record-list-item{
+    flex: 1;
+}
+.footer-columns .list-mail-addresses,
+.footer-columns .list-mail-item{
+    overflow: hidden;
+}
+.footer-columns .btn-mail{
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.footer-columns .header-page .record-list{
+    justify-content: space-between;
+}
+.footer-columns .header-page-item{
+    flex-wrap: wrap;
+    overflow: hidden; gap: 30px;
+}
+
+.footer-page-columns{
+    display: flex;
+    flex-direction: column;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.footer-custom-grids{
+    --gutter-x: 15px;
+    --gutter-y: 8px;
+    --cols-in-row: 4;
+    gap: var(--gutter-y) 0;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: calc(var(--gutter-x) * -1);
+    margin-right: calc(var(--gutter-x) * -1);
+}
+.footer-grid{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding-left: var(--gutter-x);
+    padding-right: var(--gutter-x);
+    padding-top: var(--gutter-y);
+    padding-bottom: var(--gutter-y);
+    min-width: calc(100% / var(--cols-in-row));
+}
+
+.footer-nav{
+    gap: 18px;
+}
+
+.footer-nav, .footer-nav-list, .footer-nav-list--item{
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-nav-list{
+    gap: 5px;
+    padding-bottom: 40px;
+}
+.footer-nav-title{
+    font-size: var(--text-2xl);
+}
+.btn-footer-link{
+    font-size: var(--text-2xl);
+    color: var(--other-color-1);
+}
+.btn-footer-link:hover{color: var(--white);}
+
+.pay-methods-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+}
+.pay-methods-block{
+    display: flex; gap: 10px;
+    flex-direction: column;
+}
+.footer-columns .record-label-text{
+    white-space: normal;
+}
+
+.footer-last-row{
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    gap: 20px;
+}
+
+.footer-page-item{
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.footer-page-item:not(:last-child) {
+    border-bottom: 1px solid var(--border-color-2);
+}

@@ -1,0 +1,103 @@
+@import "./variables.css";
+
+.hide-scroll {
+    -ms-overflow-style: none !important;  /* Internet Explorer 10+ */
+    scrollbar-width: none !important;  /* Firefox, Safari 18.2+, Chromium 121+ */
+}
+.hide-scroll::-webkit-scrollbar { 
+    display: none !important;  /* Older Safari and Chromium */
+}
+
+.h-full{height:100%;}
+.bg-white{background-color: var(--white);}
+body {
+    font-size: 100%;
+    font-family: var(--fotnFamily);
+    font-weight: var(--defaultFontWeight);
+    font-size: var(--defaultFontSize);
+    line-height: var(--defaultLineHeight);
+    -ms-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+    color: var(--defaultTextColor);
+    overflow-x: hidden;
+    background-color: var(--bg-wrapper);
+}
+.bg-image::after{
+    pointer-events: none;
+    z-index: -1;
+    top: 0;
+    width: 1920px;
+    height: 100%;
+    content: "";
+    position: fixed;
+    display: block;
+    background-image: url(../img/background-poster.png);
+    background-size: 1920px;
+    background-repeat: repeat;
+    background-position: top center;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: 400;
+    font-family: var(--fotnFamily);
+    line-height: 120%;
+}
+
+h1 {font-size: var(--h1Size);}
+h2 {font-size: var(--h2Size);}
+h3 {font-size: var(--h3Size);}
+h4 {font-size: var(--h4Size);}
+h5 {font-size: var(--h5Size);}
+
+input, button,
+textarea {font-family: var(--fotnFamily);}
+
+.radius {border-radius: var(--defaultRaduis);}
+.rounded-full{border-radius: 360px;}
+.text-nowrap{text-wrap: nowrap;}
+.flex-auto{flex: auto;}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100%;
+}
+
+.other-radius-2{
+    border-radius: var(--other-radius-2) !important;
+}
+.content {flex: auto;}
+
+.container {
+    max-width: calc(
+        var(--size-container) 
+        + (var(--px-container) * 2)
+    );
+    margin: 0 auto; width: 100%;
+    padding: 0 var(--px-container);
+}
+
+.ico{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: var(--ico-size);
+    min-height: var(--ico-size);
+    max-width: var(--ico-size);
+}
+
+.justify-content-end{
+    justify-content: flex-end;
+}
+.text-ellipse{
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.w-full{width:100%;}
+.align-items-center{align-items: center;}
+.justify-content-between{justify-content: space-between;}
